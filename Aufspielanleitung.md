@@ -45,7 +45,6 @@ Download des aktuellen Beispiel-Sketches von Jérôme (https://raw.githubusercon
 
 Es sind wenige Änderungen erforderlich (https://raw.githubusercontent.com/cactus-online/HM-Sys-sRP-Pl_PSR/main/patch). Minimal muss
 
-
 `typedef AskSin<StatusLed<4>, NoBattery, Radio<AvrSPI<10, 11, 12, 13>, 2, 100>> Hal;`
 
 zu
