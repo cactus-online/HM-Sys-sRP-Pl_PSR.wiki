@@ -10,9 +10,14 @@ wobei nach dem Komma eventuell weitere urls stehen, oder das Komma weggelassen w
 
 ***
 
-Danach die IDE starten und im Boardverwalter (Werkzeuge -> Board -> Boardverwalter) ein neues Board hinzufügen und dieses danach auswählen (Werkzeuge -> Board -> ATmega644)
+Danach die IDE starten und im Boardverwalter (Werkzeuge -> Board -> Boardverwalter) ein neues Board hinzufügen
 
-und konfigurieren (wobei ich keinen Einfluss auf die Fuses festgestellt habe, aber sicher ist sicher):
+![IDE Boardeinstellungen](https://raw.githubusercontent.com/cactus-online/HM-Sys-sRP-Pl_PSR/main/images/boardverwalter.png)
+
+und dieses danach auswählen (**Werkzeuge -> Board -> ATmega644**) und konfigurieren (wobei ich keinen Einfluss auf die Fuses festgestellt habe, aber sicher ist sicher):
+
+
+***
 
 Werkzeuge -> Board -> Clock: "External 11.0592 MHz" oder "Internal 8 MHz"
 
@@ -32,7 +37,6 @@ Ich benutze einen USBasp mit echtem 3,3V Pegel (weil mein Pololu USB AVR Program
 
 Werkzeuge -> Programmer -> "USBasp (MightyCore)"
 
-![](images/boardverwalter.png)
 ***
 
 # Den Sketch laden und anpassen
