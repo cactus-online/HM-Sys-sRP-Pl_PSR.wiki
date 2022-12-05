@@ -31,6 +31,8 @@ Werkzeuge -> Board -> Bootloader: "no bootloader"
 Ich benutze einen USBasp mit echtem 3,3V Pegel (weil mein Pololu USB AVR Programmer die nötige Betriebsspannung nicht aufbringen konnte) und habe daher als Programmer "USBasp (MightyCore)" eingestellt. **Achtung, das erfolgt nach der Boardauswahl!**
 
 Werkzeuge -> Programmer -> "USBasp (MightyCore)"
+
+![](images/boardverwalter.png)
 ***
 
 # Den Sketch laden und anpassen
@@ -51,7 +53,7 @@ geändert werden.
 
 Der PSR hat den gleichen Programmer-Anschluss wie die anderen innogy Geräte auch. In der IDE 
 
-Sketch  -> Hochladen mit Programmer
+**Sketch  -> Hochladen mit Programmer**
 
 abfeuern. 
 ***
