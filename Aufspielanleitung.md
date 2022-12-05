@@ -61,6 +61,6 @@ Der PSR hat den gleichen Programmer-Anschluss wie die anderen innogy Geräte auc
 
 abfeuern. 
 ***
-Nun noch in der CCU anlernen. Das war es. 
+Nun noch an die CCU anlernen. Das war es. 
 
 Viel Spaß mit dem neuen HM-Sys-sRP-Pl
