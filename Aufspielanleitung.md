@@ -55,7 +55,9 @@ geändert werden. **#define USE_HW_SERIAL** ist auch ganz hilfreich.
 
 # Aufspielen auf PSR
 
-Der PSR hat den gleichen Programmer-Anschluss wie die anderen innogy Geräte auch. In der IDE 
+Der PSR hat den gleichen Programmer-Anschluss wie die anderen innogy Geräte auch. Vergl. https://homematic-forum.de/forum/viewtopic.php?f=76&t=65146&start=10#p706911
+
+In der IDE 
 
 **Sketch  -> Hochladen mit Programmer**
 
